@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Apache Ant build (Ant 1.6.x era). Not run: no JDK or Ant is installed on the machine that wrote this file.
+  Targets:
+    compile   javac -source 1.4 -target 1.4 for src/java and test/java  (needs lib/jsf-api.jar, lib/jsf-impl.jar,
+              lib/servlet-api.jar, lib/jsp-api.jar, lib/postgresql.jar, see lib/README.txt)
+    test      runs demo.pi.tests.TestRunner against config/pi.test.properties (demo datastore only)
+    war       builds dist/pi.war from web/ and the compiled classes
+    clean     removes build/ and dist/
+-->
+<project name="pi" default="war" basedir=".">
+
+  <property name="src.dir" value="src/java"/>
+  <property name="test.dir" value="test/java"/>
+  <property name="web.dir" value="web"/>
+  <property name="lib.dir" value="lib"/>
+  <property name="build.dir" value="build"/>
+  <property name="classes.dir" value="${build.dir}/classes"/>
+  <property name="test.classes.dir" value="${build.dir}/test-classes"/>
+  <property name="dist.dir" value="dist"/>
+  <property name="config.test" value="config/pi.test.properties"/>
+
+  <path id="compile.classpath">
+    <fileset dir="${lib.dir}" includes="*.jar"/>
+  </path>
+
+  <target name="init">
+    <mkdir dir="${classes.dir}"/>
+    <mkdir dir="${test.classes.dir}"/>
+  </target>
+
+  <target name="compile" depends="init" description="Compile application code for JDK 1.4">
+    <javac srcdir="${src.dir}" destdir="${classes.dir}" source="1.4" target="1.4"
+           debug="on" deprecation="on" includeantruntime="false">
+      <classpath refid="compile.classpath"/>
+    </javac>
+  </target>
+
+  <target name="compile-tests" depends="compile" description="Compile test code">
+    <javac srcdir="${test.dir}" destdir="${test.classes.dir}" source="1.4" target="1.4"
+           debug="on" includeantruntime="false">
+      <classpath>
+        <path refid="compile.classpath"/>
+        <pathelement location="${classes.dir}"/>
+      </classpath>
+    </javac>
+  </target>
+
+  <target name="test" depends="compile-tests" description="Run the test suite against the demo database">
+    <java classname="demo.pi.tests.TestRunner" fork="true" failonerror="true">
+      <sysproperty key="pi.config" value="${config.test}"/>
+      <classpath>
+        <path refid="compile.classpath"/>
+        <pathelement location="${classes.dir}"/>
+        <pathelement location="${test.classes.dir}"/>
+      </classpath>
+    </java>
+  </target>
+
+  <target name="war" depends="compile" description="Build the web archive for Tomcat 5.5">
+    <mkdir dir="${dist.dir}"/>
+    <war destfile="${dist.dir}/pi.war" webxml="${web.dir}/WEB-INF/web.xml">
+      <fileset dir="${web.dir}" excludes="WEB-INF/web.xml"/>
+      <lib dir="${lib.dir}" includes="*.jar" excludes="servlet-api.jar,jsp-api.jar"/>
+      <classes dir="${classes.dir}"/>
+    </war>
+  </target>
+
+  <target name="clean" description="Remove build output">
+    <delete dir="${build.dir}"/>
+    <delete dir="${dist.dir}"/>
+  </target>
+
+</project>

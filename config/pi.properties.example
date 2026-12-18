@@ -1,0 +1,26 @@
+# Copy to config/pi.properties (git-ignored, never committed) and edit.
+# Run with:  -Dpi.config=config/pi.properties
+# Everything here is for a local, synthetic demo datastore only.
+
+db.driver=org.postgresql.Driver
+db.url=jdbc:postgresql://localhost:5432/pi_demo
+db.user=pi_app
+# Set the password for your local demo database here (left empty on purpose).
+db.password=
+
+# The seed tool refuses to run while this is empty or shorter than 10 characters.
+seed.demoPassword=
+
+session.idleMinutes=20
+lockout.failures=5
+lockout.minutes=15
+password.iterations=1000
+search.limit=200
+refund.approvalThresholdCents=500000
+underwriting.referScore=40
+
+scheduler.intervalMinutes=60
+job.user=batch
+
+# Folder for uploaded synthetic documents (must exist, local disk only).
+storage.docDir=

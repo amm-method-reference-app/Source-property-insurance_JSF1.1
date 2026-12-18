@@ -1,0 +1,8 @@
+<%-- Page footer: closes div#main, div#page, body and html opened by header.jspf. --%>
+</div>
+<div id="footer">
+Demonstration system with synthetic data only. Nothing here is real customer, policy or payment data.
+</div>
+</div>
+</body>
+</html>

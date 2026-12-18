@@ -1,0 +1,35 @@
+{
+  "checkedAt": "2026-12-17T08:20:44.134Z",
+  "method": "tools/static_check.js (heuristic; not a Java compiler)",
+  "javaFiles": 70,
+  "classes": 70,
+  "jspFiles": 26,
+  "xmlFiles": 2,
+  "managedBeans": 13,
+  "schemaTables": 31,
+  "reviewedUnescapedOutputs": [
+    "web/documents.jsp: documentBean.uploadHtml",
+    "web/reports.jsp: reportBean.policyHtml",
+    "web/reports.jsp: reportBean.claimHtml",
+    "web/reports.jsp: reportBean.agingHtml",
+    "web/reports.jsp: reportBean.opsHtml",
+    "web/system.jsp: adminBean.systemHtml"
+  ],
+  "titleScriptlets": 23,
+  "errors": 0,
+  "warnings": 11,
+  "errorList": [],
+  "warningList": [
+    "src/java/demo/pi/service/BillingService.java:159: .isEmpty( may be a JDK 5 String method; collections are fine",
+    "src/java/demo/pi/service/BillingService.java:216: .isEmpty( may be a JDK 5 String method; collections are fine",
+    "src/java/demo/pi/service/BillingService.java:252: .isEmpty( may be a JDK 5 String method; collections are fine",
+    "src/java/demo/pi/service/BillingService.java:326: .isEmpty( may be a JDK 5 String method; collections are fine",
+    "src/java/demo/pi/service/CustomerService.java:114: .isEmpty( may be a JDK 5 String method; collections are fine",
+    "src/java/demo/pi/service/FraudService.java:77: .isEmpty( may be a JDK 5 String method; collections are fine",
+    "src/java/demo/pi/service/ReinsuranceService.java:102: .isEmpty( may be a JDK 5 String method; collections are fine",
+    "src/java/demo/pi/web/Html.java:136: .isEmpty( may be a JDK 5 String method; collections are fine",
+    "test/java/demo/pi/tests/CustomerPolicyTest.java:798: .isEmpty( may be a JDK 5 String method; collections are fine",
+    "test/java/demo/pi/tests/CustomerPolicyTest.java:803: .isEmpty( may be a JDK 5 String method; collections are fine",
+    "test/java/demo/pi/tests/TestRunner.java:54: .isEmpty( may be a JDK 5 String method; collections are fine"
+  ]
+}

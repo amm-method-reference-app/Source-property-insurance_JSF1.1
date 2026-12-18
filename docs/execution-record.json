@@ -1,0 +1,21 @@
+{
+  "note": "These are the only commands that were executed. All of them are local Node.js tools reading the project's own files. No Java, JSP, XML schema or SQL was compiled, parsed by its real engine, or run. Results copied from the console on 2026-12-17. The run commands are also wrapped by scripts\\check-all.ps1.",
+  "runs": [
+    {"command": "node tools\\static_check.js --out docs\\static-check.json", "result": "exit 0: 70 Java files, 26 JSP/JSPF, 2 XML, 13 managed beans, 31 tables; 0 errors, 11 warnings (all .isEmpty( on List or Map receivers, valid in JDK 1.4)"},
+    {"command": "node tools\\count_loc.js --out docs\\loc-measurement.json", "result": "exit 0: app 9,464 + test 3,219 = 12,683 code lines in 70 Java files (reference range 8,500-11,500: outside, above by 1,183); 50 test sections declared"},
+    {"command": "node tools\\build_pages.js", "result": "exit 0: wrote docs/project-summary.html and docs/token-usage-and-time.html"},
+    {"command": "node tools\\check_html.js", "result": "exit 0: tags balanced, required sections present in order, 11 and 1 relative links resolve (a first run failed on a missing STATUS.md link; fixed)"}
+  ],
+  "limitations": [
+    "Nothing was compiled: no JDK was available, so the first real compile error is unknown. Expect some.",
+    "Nothing was deployed to Tomcat: the JSF 1.1 view state, hidden-token round trip, h:commandLink with f:param inside h:dataTable, and EL syntax are written from memory of the 1.1 API and are unverified.",
+    "No SQL ran: the schema was never loaded into PostgreSQL 8.0, so constraints, sequences and every SQL string are unverified.",
+    "The 50 test sections have not run; hand-worked expected values inside them are not results.",
+    "No connection pool: each transaction opens a connection.",
+    "Passwords use PBKDF2-HMAC-SHA1 (the only HMAC available on the era's JCE); must_change is stored but not enforced; no TLS.",
+    "No version column: concurrent edits of the same row are last write wins (money paths lock rows with SELECT FOR UPDATE).",
+    "File upload is a hand-written multipart parser in UploadServlet because JSF 1.1 has no upload component.",
+    "Five web pages output bean-built HTML with escape=false; each value is escaped in demo.pi.web.Html or restricted to digits and a hex token. This was read by hand, not tested.",
+    "Web search was unavailable (HTTP 400), so the research used direct page fetches only; several facts are listed as not verified in docs/RESEARCH-NOTE.md."
+  ]
+}

@@ -1,0 +1,67 @@
+-- Drops every object created by schema.sql: tables in reverse creation order, then sequences.
+-- Use only on the labelled local demo database (see scripts/reset-demo.ps1). Run as the owner.
+-- PostgreSQL 8.0 has no DROP ... IF EXISTS (added in 8.2), so apply this only where schema.sql was applied;
+-- run it with psql -v ON_ERROR_STOP=1 so a missing object stops the script instead of hiding a problem.
+
+DROP TABLE task;
+DROP TABLE correspondence;
+DROP TABLE letter_template;
+DROP TABLE document;
+DROP TABLE cession;
+DROP TABLE treaty;
+DROP TABLE commission;
+DROP TABLE refund;
+DROP TABLE billing_payment;
+DROP TABLE invoice;
+DROP TABLE fraud_flag;
+DROP TABLE recovery;
+DROP TABLE claim_activity;
+DROP TABLE claim_payment;
+DROP TABLE claim_reserve;
+DROP TABLE claim;
+DROP TABLE underwriting_referral;
+DROP TABLE policy_event;
+DROP TABLE coverage;
+DROP TABLE policy;
+DROP TABLE moratorium;
+DROP TABLE property;
+DROP TABLE customer;
+DROP TABLE rate_table;
+DROP TABLE lookup_value;
+DROP TABLE error_log;
+DROP TABLE job_run;
+DROP TABLE audit_log;
+DROP TABLE role_permission;
+DROP TABLE app_user;
+DROP TABLE app_meta;
+
+DROP SEQUENCE seq_task;
+DROP SEQUENCE seq_correspondence;
+DROP SEQUENCE seq_document;
+DROP SEQUENCE seq_cession;
+DROP SEQUENCE seq_treaty;
+DROP SEQUENCE seq_commission;
+DROP SEQUENCE seq_refund;
+DROP SEQUENCE seq_billing_payment;
+DROP SEQUENCE seq_invoice;
+DROP SEQUENCE seq_fraud_flag;
+DROP SEQUENCE seq_recovery;
+DROP SEQUENCE seq_claim_activity;
+DROP SEQUENCE seq_claim_payment;
+DROP SEQUENCE seq_claim_reserve;
+DROP SEQUENCE seq_claim;
+DROP SEQUENCE seq_underwriting_referral;
+DROP SEQUENCE seq_policy_event;
+DROP SEQUENCE seq_coverage;
+DROP SEQUENCE seq_policy;
+DROP SEQUENCE seq_moratorium;
+DROP SEQUENCE seq_property;
+DROP SEQUENCE seq_customer;
+DROP SEQUENCE seq_error_log;
+DROP SEQUENCE seq_job_run;
+DROP SEQUENCE seq_audit_log;
+DROP SEQUENCE seq_app_user;
+DROP SEQUENCE seq_invoice_no;
+DROP SEQUENCE seq_claim_no;
+DROP SEQUENCE seq_policy_no;
+DROP SEQUENCE seq_customer_no;

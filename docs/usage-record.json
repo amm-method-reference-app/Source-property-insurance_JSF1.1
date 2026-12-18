@@ -1,0 +1,19 @@
+{
+  "caveat": "Token counts were not available to the assistant in this session (the usage tool reports only the context window, and the plan limits do not apply to this gateway), so every token figure is shown as unavailable rather than estimated. The session also covered earlier projects before this one, so a session total would not be this project's alone.",
+  "source": "mcp session metadata (get_session) and file timestamps; no token telemetry was available",
+  "tokens": {"input": null, "output": null, "cacheRead": null, "cacheCreation": null},
+  "subagentCount": null,
+  "byModel": [],
+  "byPhase": [],
+  "timeline": [
+    {"at": "2026-12-16T04:54:32Z", "event": "Session created (the session then also produced other sample applications; this project's start time was not recorded separately)"},
+    {"at": "2026-12-17T08:18:27Z", "event": "Session last-activity time at the moment of the get_session query used for this page"}
+  ],
+  "notShown": [
+    "Token counts of any kind, per model or per phase.",
+    "Time spent on this project alone: the session spans earlier projects, and only first-to-last file times on disk are shown.",
+    "The number of subagents launched for this project is not recorded in a form the page can read, so it is shown as unavailable.",
+    "Cost: none is estimated.",
+    "Active (non-idle) time: message timestamps were not available."
+  ]
+}

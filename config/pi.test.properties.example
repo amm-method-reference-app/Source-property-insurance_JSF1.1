@@ -1,0 +1,26 @@
+# Copy to config/pi.test.properties (git-ignored, never committed) and edit.
+# Used by scripts\run-tests.ps1 and "ant test". Everything here is for a local, synthetic test datastore only.
+# The database name MUST end in _test, the URL MUST be loopback, and the database MUST hold the PI-DEMO-PG marker
+# and the seeded demo data. Database tests refuse to run otherwise.
+
+db.driver=org.postgresql.Driver
+db.url=jdbc:postgresql://127.0.0.1:5432/pi_demo_test
+db.user=pi_app
+# Set the password for your local test database here (left empty on purpose).
+db.password=
+
+seed.demoPassword=
+
+session.idleMinutes=20
+lockout.failures=5
+lockout.minutes=15
+password.iterations=1000
+search.limit=200
+refund.approvalThresholdCents=500000
+underwriting.referScore=40
+
+scheduler.intervalMinutes=60
+job.user=batch
+
+# Test uploads go to a temporary folder you create locally (must exist, local disk only).
+storage.docDir=

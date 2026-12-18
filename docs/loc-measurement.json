@@ -1,0 +1,744 @@
+{
+  "measuredAt": "2026-12-17T08:20:44.282Z",
+  "method": "tools/count_loc.js",
+  "totals": {
+    "app": {
+      "files": 63,
+      "physical": 11492,
+      "code": 9464
+    },
+    "test": {
+      "files": 7,
+      "physical": 3793,
+      "code": 3219
+    },
+    "pages": {
+      "files": 26,
+      "physical": 2129,
+      "code": 2029
+    },
+    "markup": {
+      "files": 3,
+      "physical": 357,
+      "code": 303
+    },
+    "css": {
+      "files": 1,
+      "physical": 108,
+      "code": 88
+    },
+    "sql": {
+      "files": 2,
+      "physical": 466,
+      "code": 401
+    },
+    "config": {
+      "files": 2,
+      "physical": 52,
+      "code": 30
+    },
+    "tooling": {
+      "files": 9,
+      "physical": 1291,
+      "code": 1120
+    },
+    "source": {
+      "files": 70,
+      "physical": 15285,
+      "code": 12683
+    }
+  },
+  "testBegins": 50,
+  "range": {
+    "low": 8500,
+    "high": 11500
+  },
+  "withinRange": false,
+  "files": [
+    {
+      "file": "src/java/demo/pi/core/Clock.java",
+      "kind": "app",
+      "physical": 117,
+      "code": 94
+    },
+    {
+      "file": "src/java/demo/pi/core/Config.java",
+      "kind": "app",
+      "physical": 97,
+      "code": 80
+    },
+    {
+      "file": "src/java/demo/pi/core/Const.java",
+      "kind": "app",
+      "physical": 85,
+      "code": 65
+    },
+    {
+      "file": "src/java/demo/pi/core/Csv.java",
+      "kind": "app",
+      "physical": 107,
+      "code": 90
+    },
+    {
+      "file": "src/java/demo/pi/core/Ctx.java",
+      "kind": "app",
+      "physical": 34,
+      "code": 24
+    },
+    {
+      "file": "src/java/demo/pi/core/Hex.java",
+      "kind": "app",
+      "physical": 35,
+      "code": 30
+    },
+    {
+      "file": "src/java/demo/pi/core/Log.java",
+      "kind": "app",
+      "physical": 27,
+      "code": 17
+    },
+    {
+      "file": "src/java/demo/pi/core/Money.java",
+      "kind": "app",
+      "physical": 140,
+      "code": 116
+    },
+    {
+      "file": "src/java/demo/pi/core/PiException.java",
+      "kind": "app",
+      "physical": 62,
+      "code": 45
+    },
+    {
+      "file": "src/java/demo/pi/core/Validate.java",
+      "kind": "app",
+      "physical": 147,
+      "code": 126
+    },
+    {
+      "file": "src/java/demo/pi/db/Db.java",
+      "kind": "app",
+      "physical": 129,
+      "code": 97
+    },
+    {
+      "file": "src/java/demo/pi/db/Row.java",
+      "kind": "app",
+      "physical": 35,
+      "code": 26
+    },
+    {
+      "file": "src/java/demo/pi/db/Tx.java",
+      "kind": "app",
+      "physical": 261,
+      "code": 221
+    },
+    {
+      "file": "src/java/demo/pi/job/ExpirationJob.java",
+      "kind": "app",
+      "physical": 22,
+      "code": 12
+    },
+    {
+      "file": "src/java/demo/pi/job/FraudJob.java",
+      "kind": "app",
+      "physical": 21,
+      "code": 12
+    },
+    {
+      "file": "src/java/demo/pi/job/JobMain.java",
+      "kind": "app",
+      "physical": 155,
+      "code": 133
+    },
+    {
+      "file": "src/java/demo/pi/job/JobRunner.java",
+      "kind": "app",
+      "physical": 199,
+      "code": 150
+    },
+    {
+      "file": "src/java/demo/pi/job/PaymentJob.java",
+      "kind": "app",
+      "physical": 22,
+      "code": 12
+    },
+    {
+      "file": "src/java/demo/pi/job/RenewalJob.java",
+      "kind": "app",
+      "physical": 89,
+      "code": 66
+    },
+    {
+      "file": "src/java/demo/pi/job/ReserveJob.java",
+      "kind": "app",
+      "physical": 60,
+      "code": 45
+    },
+    {
+      "file": "src/java/demo/pi/rating/RatingService.java",
+      "kind": "app",
+      "physical": 290,
+      "code": 220
+    },
+    {
+      "file": "src/java/demo/pi/security/AuthService.java",
+      "kind": "app",
+      "physical": 241,
+      "code": 189
+    },
+    {
+      "file": "src/java/demo/pi/security/Authz.java",
+      "kind": "app",
+      "physical": 33,
+      "code": 22
+    },
+    {
+      "file": "src/java/demo/pi/security/DeniedRecorder.java",
+      "kind": "app",
+      "physical": 33,
+      "code": 26
+    },
+    {
+      "file": "src/java/demo/pi/security/PasswordHasher.java",
+      "kind": "app",
+      "physical": 125,
+      "code": 100
+    },
+    {
+      "file": "src/java/demo/pi/seed/SeedMain.java",
+      "kind": "app",
+      "physical": 71,
+      "code": 59
+    },
+    {
+      "file": "src/java/demo/pi/seed/SeedService.java",
+      "kind": "app",
+      "physical": 1055,
+      "code": 918
+    },
+    {
+      "file": "src/java/demo/pi/service/AdminService.java",
+      "kind": "app",
+      "physical": 405,
+      "code": 350
+    },
+    {
+      "file": "src/java/demo/pi/service/Audit.java",
+      "kind": "app",
+      "physical": 38,
+      "code": 28
+    },
+    {
+      "file": "src/java/demo/pi/service/BillingService.java",
+      "kind": "app",
+      "physical": 526,
+      "code": 457
+    },
+    {
+      "file": "src/java/demo/pi/service/ClaimService.java",
+      "kind": "app",
+      "physical": 575,
+      "code": 491
+    },
+    {
+      "file": "src/java/demo/pi/service/CustomerService.java",
+      "kind": "app",
+      "physical": 270,
+      "code": 235
+    },
+    {
+      "file": "src/java/demo/pi/service/DocumentService.java",
+      "kind": "app",
+      "physical": 460,
+      "code": 394
+    },
+    {
+      "file": "src/java/demo/pi/service/FraudService.java",
+      "kind": "app",
+      "physical": 177,
+      "code": 130
+    },
+    {
+      "file": "src/java/demo/pi/service/PolicyService.java",
+      "kind": "app",
+      "physical": 612,
+      "code": 514
+    },
+    {
+      "file": "src/java/demo/pi/service/PropertyService.java",
+      "kind": "app",
+      "physical": 140,
+      "code": 114
+    },
+    {
+      "file": "src/java/demo/pi/service/ReinsuranceService.java",
+      "kind": "app",
+      "physical": 173,
+      "code": 149
+    },
+    {
+      "file": "src/java/demo/pi/service/ReportService.java",
+      "kind": "app",
+      "physical": 250,
+      "code": 208
+    },
+    {
+      "file": "src/java/demo/pi/service/TaskService.java",
+      "kind": "app",
+      "physical": 148,
+      "code": 132
+    },
+    {
+      "file": "src/java/demo/pi/service/UnderwritingService.java",
+      "kind": "app",
+      "physical": 152,
+      "code": 132
+    },
+    {
+      "file": "src/java/demo/pi/web/AdminBean.java",
+      "kind": "app",
+      "physical": 346,
+      "code": 278
+    },
+    {
+      "file": "src/java/demo/pi/web/AuthFilter.java",
+      "kind": "app",
+      "physical": 88,
+      "code": 65
+    },
+    {
+      "file": "src/java/demo/pi/web/BaseBean.java",
+      "kind": "app",
+      "physical": 282,
+      "code": 208
+    },
+    {
+      "file": "src/java/demo/pi/web/BillingBean.java",
+      "kind": "app",
+      "physical": 325,
+      "code": 263
+    },
+    {
+      "file": "src/java/demo/pi/web/ClaimBean.java",
+      "kind": "app",
+      "physical": 323,
+      "code": 274
+    },
+    {
+      "file": "src/java/demo/pi/web/CustomerBean.java",
+      "kind": "app",
+      "physical": 244,
+      "code": 203
+    },
+    {
+      "file": "src/java/demo/pi/web/DashboardBean.java",
+      "kind": "app",
+      "physical": 85,
+      "code": 70
+    },
+    {
+      "file": "src/java/demo/pi/web/DateConverter.java",
+      "kind": "app",
+      "physical": 26,
+      "code": 20
+    },
+    {
+      "file": "src/java/demo/pi/web/DocumentBean.java",
+      "kind": "app",
+      "physical": 155,
+      "code": 126
+    },
+    {
+      "file": "src/java/demo/pi/web/ExportServlet.java",
+      "kind": "app",
+      "physical": 145,
+      "code": 124
+    },
+    {
+      "file": "src/java/demo/pi/web/Html.java",
+      "kind": "app",
+      "physical": 151,
+      "code": 134
+    },
+    {
+      "file": "src/java/demo/pi/web/LoginBean.java",
+      "kind": "app",
+      "physical": 91,
+      "code": 72
+    },
+    {
+      "file": "src/java/demo/pi/web/Messages.java",
+      "kind": "app",
+      "physical": 78,
+      "code": 56
+    },
+    {
+      "file": "src/java/demo/pi/web/MoneyConverter.java",
+      "kind": "app",
+      "physical": 24,
+      "code": 19
+    },
+    {
+      "file": "src/java/demo/pi/web/PolicyBean.java",
+      "kind": "app",
+      "physical": 341,
+      "code": 285
+    },
+    {
+      "file": "src/java/demo/pi/web/ReinsuranceBean.java",
+      "kind": "app",
+      "physical": 107,
+      "code": 93
+    },
+    {
+      "file": "src/java/demo/pi/web/ReportBean.java",
+      "kind": "app",
+      "physical": 208,
+      "code": 165
+    },
+    {
+      "file": "src/java/demo/pi/web/SessionBean.java",
+      "kind": "app",
+      "physical": 255,
+      "code": 184
+    },
+    {
+      "file": "src/java/demo/pi/web/StampConverter.java",
+      "kind": "app",
+      "physical": 26,
+      "code": 20
+    },
+    {
+      "file": "src/java/demo/pi/web/StartupListener.java",
+      "kind": "app",
+      "physical": 37,
+      "code": 25
+    },
+    {
+      "file": "src/java/demo/pi/web/TaskBean.java",
+      "kind": "app",
+      "physical": 123,
+      "code": 105
+    },
+    {
+      "file": "src/java/demo/pi/web/UnderwritingBean.java",
+      "kind": "app",
+      "physical": 128,
+      "code": 105
+    },
+    {
+      "file": "src/java/demo/pi/web/UploadServlet.java",
+      "kind": "app",
+      "physical": 286,
+      "code": 241
+    },
+    {
+      "file": "test/java/demo/pi/tests/ClaimBillingTest.java",
+      "kind": "test",
+      "physical": 1003,
+      "code": 854,
+      "testBegins": 12
+    },
+    {
+      "file": "test/java/demo/pi/tests/CoreTest.java",
+      "kind": "test",
+      "physical": 351,
+      "code": 300,
+      "testBegins": 5
+    },
+    {
+      "file": "test/java/demo/pi/tests/CustomerPolicyTest.java",
+      "kind": "test",
+      "physical": 873,
+      "code": 734,
+      "testBegins": 10
+    },
+    {
+      "file": "test/java/demo/pi/tests/JobDocumentTest.java",
+      "kind": "test",
+      "physical": 900,
+      "code": 779,
+      "testBegins": 7
+    },
+    {
+      "file": "test/java/demo/pi/tests/SecurityTest.java",
+      "kind": "test",
+      "physical": 521,
+      "code": 440,
+      "testBegins": 10
+    },
+    {
+      "file": "test/java/demo/pi/tests/TestBase.java",
+      "kind": "test",
+      "physical": 86,
+      "code": 65,
+      "testBegins": 0
+    },
+    {
+      "file": "test/java/demo/pi/tests/TestRunner.java",
+      "kind": "test",
+      "physical": 59,
+      "code": 47,
+      "testBegins": 6
+    },
+    {
+      "file": "web/admin-lookups.jsp",
+      "kind": "pages",
+      "physical": 51,
+      "code": 48
+    },
+    {
+      "file": "web/admin-users.jsp",
+      "kind": "pages",
+      "physical": 87,
+      "code": 84
+    },
+    {
+      "file": "web/audit.jsp",
+      "kind": "pages",
+      "physical": 64,
+      "code": 62
+    },
+    {
+      "file": "web/billing.jsp",
+      "kind": "pages",
+      "physical": 75,
+      "code": 72
+    },
+    {
+      "file": "web/claim.jsp",
+      "kind": "pages",
+      "physical": 225,
+      "code": 216
+    },
+    {
+      "file": "web/claims.jsp",
+      "kind": "pages",
+      "physical": 88,
+      "code": 85
+    },
+    {
+      "file": "web/commissions.jsp",
+      "kind": "pages",
+      "physical": 57,
+      "code": 55
+    },
+    {
+      "file": "web/customer.jsp",
+      "kind": "pages",
+      "physical": 227,
+      "code": 219
+    },
+    {
+      "file": "web/customers.jsp",
+      "kind": "pages",
+      "physical": 116,
+      "code": 111
+    },
+    {
+      "file": "web/documents.jsp",
+      "kind": "pages",
+      "physical": 97,
+      "code": 90
+    },
+    {
+      "file": "web/errors.jsp",
+      "kind": "pages",
+      "physical": 32,
+      "code": 31
+    },
+    {
+      "file": "web/includes/footer.jspf",
+      "kind": "pages",
+      "physical": 8,
+      "code": 7
+    },
+    {
+      "file": "web/includes/header.jspf",
+      "kind": "pages",
+      "physical": 33,
+      "code": 26
+    },
+    {
+      "file": "web/includes/nav.jspf",
+      "kind": "pages",
+      "physical": 26,
+      "code": 22
+    },
+    {
+      "file": "web/index.jsp",
+      "kind": "pages",
+      "physical": 43,
+      "code": 41
+    },
+    {
+      "file": "web/invoice.jsp",
+      "kind": "pages",
+      "physical": 74,
+      "code": 70
+    },
+    {
+      "file": "web/jobs.jsp",
+      "kind": "pages",
+      "physical": 72,
+      "code": 70
+    },
+    {
+      "file": "web/login.jsp",
+      "kind": "pages",
+      "physical": 25,
+      "code": 24
+    },
+    {
+      "file": "web/policies.jsp",
+      "kind": "pages",
+      "physical": 74,
+      "code": 71
+    },
+    {
+      "file": "web/policy.jsp",
+      "kind": "pages",
+      "physical": 193,
+      "code": 181
+    },
+    {
+      "file": "web/referrals.jsp",
+      "kind": "pages",
+      "physical": 104,
+      "code": 100
+    },
+    {
+      "file": "web/refunds.jsp",
+      "kind": "pages",
+      "physical": 85,
+      "code": 82
+    },
+    {
+      "file": "web/reinsurance.jsp",
+      "kind": "pages",
+      "physical": 100,
+      "code": 97
+    },
+    {
+      "file": "web/reports.jsp",
+      "kind": "pages",
+      "physical": 72,
+      "code": 68
+    },
+    {
+      "file": "web/system.jsp",
+      "kind": "pages",
+      "physical": 13,
+      "code": 12
+    },
+    {
+      "file": "web/tasks.jsp",
+      "kind": "pages",
+      "physical": 88,
+      "code": 85
+    },
+    {
+      "file": "web/WEB-INF/faces-config.xml",
+      "kind": "markup",
+      "physical": 179,
+      "code": 156
+    },
+    {
+      "file": "web/WEB-INF/web.xml",
+      "kind": "markup",
+      "physical": 104,
+      "code": 91
+    },
+    {
+      "file": "build.xml",
+      "kind": "markup",
+      "physical": 74,
+      "code": 56
+    },
+    {
+      "file": "web/css/pi.css",
+      "kind": "css",
+      "physical": 108,
+      "code": 88
+    },
+    {
+      "file": "sql/drop_all.sql",
+      "kind": "sql",
+      "physical": 67,
+      "code": 61
+    },
+    {
+      "file": "sql/schema.sql",
+      "kind": "sql",
+      "physical": 399,
+      "code": 340
+    },
+    {
+      "file": "config/pi.properties.example",
+      "kind": "config",
+      "physical": 26,
+      "code": 15
+    },
+    {
+      "file": "config/pi.test.properties.example",
+      "kind": "config",
+      "physical": 26,
+      "code": 15
+    },
+    {
+      "file": "tools/build_pages.js",
+      "kind": "tooling",
+      "physical": 175,
+      "code": 146
+    },
+    {
+      "file": "tools/check_html.js",
+      "kind": "tooling",
+      "physical": 47,
+      "code": 46
+    },
+    {
+      "file": "tools/count_loc.js",
+      "kind": "tooling",
+      "physical": 175,
+      "code": 137
+    },
+    {
+      "file": "tools/static_check.js",
+      "kind": "tooling",
+      "physical": 774,
+      "code": 697
+    },
+    {
+      "file": "scripts/backup-demo-db.ps1",
+      "kind": "tooling",
+      "physical": 29,
+      "code": 27
+    },
+    {
+      "file": "scripts/check-all.ps1",
+      "kind": "tooling",
+      "physical": 19,
+      "code": 13
+    },
+    {
+      "file": "scripts/create-demo-db.ps1",
+      "kind": "tooling",
+      "physical": 34,
+      "code": 24
+    },
+    {
+      "file": "scripts/run-tests.ps1",
+      "kind": "tooling",
+      "physical": 21,
+      "code": 18
+    },
+    {
+      "file": "scripts/seed.ps1",
+      "kind": "tooling",
+      "physical": 17,
+      "code": 12
+    }
+  ]
+}

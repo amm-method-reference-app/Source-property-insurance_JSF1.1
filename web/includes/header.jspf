@@ -1,0 +1,33 @@
+<%--
+  Page header. A page includes it right after <f:view>, having declared the h and f tag
+  libraries and a scriptlet variable: <% String pageTitle = "Customers"; %> (before f:view).
+  It opens html, body, div#page and div#main, and shows the banner, the sign-out form,
+  the menu and any flash message left by a redirect (the upload servlet). The page then
+  adds its ready getters and h:messages, and ends with footer.jspf.
+--%>
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title><%= pageTitle %> - Property Insurance Demo</title>
+<link rel="stylesheet" type="text/css" href="css/pi.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page content</a>
+<div id="page">
+<div id="banner">
+<span class="brand">Property Insurance Demo</span>
+<span class="tag">Synthetic data. Not for production.</span>
+<h:form id="signout" styleClass="signout" rendered="#{sessionBean.loggedIn}">
+<h:outputText value="#{sessionBean.userName}" styleClass="who"/>
+<h:outputText value="Role:" styleClass="who"/>
+<h:outputText value="#{sessionBean.role}" styleClass="who"/>
+<h:commandButton id="logout" value="Sign out" action="#{loginBean.logout}" styleClass="btn"/>
+<h:inputHidden value="#{sessionBean.formToken}"/>
+</h:form>
+</div>
+<%@ include file="/includes/nav.jspf" %>
+<div id="main">
+<h1><%= pageTitle %></h1>
+<h:outputText value="#{sessionBean.flashText}" styleClass="msg-info" rendered="#{sessionBean.flashPending and not sessionBean.flashError}"/>
+<h:outputText value="#{sessionBean.flashText}" styleClass="msg-error" rendered="#{sessionBean.flashPending and sessionBean.flashError}"/>

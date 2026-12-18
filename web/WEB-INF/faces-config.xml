@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE faces-config PUBLIC "-//Sun Microsystems, Inc.//DTD JavaServer Faces Config 1.1//EN" "http://java.sun.com/dtd/web-facesconfig_1_1.dtd">
+<faces-config>
+
+    <!-- Output converters used in the tables: money in cents, dates, time stamps. -->
+    <converter>
+        <converter-id>piMoney</converter-id>
+        <converter-class>demo.pi.web.MoneyConverter</converter-class>
+    </converter>
+    <converter>
+        <converter-id>piDate</converter-id>
+        <converter-class>demo.pi.web.DateConverter</converter-class>
+    </converter>
+    <converter>
+        <converter-id>piStamp</converter-id>
+        <converter-class>demo.pi.web.StampConverter</converter-class>
+    </converter>
+
+    <!-- Sign-in state, one-time form tokens and the flash message. The AuthFilter reads it by this name. -->
+    <managed-bean>
+        <managed-bean-name>sessionBean</managed-bean-name>
+        <managed-bean-class>demo.pi.web.SessionBean</managed-bean-class>
+        <managed-bean-scope>session</managed-bean-scope>
+    </managed-bean>
+
+    <managed-bean>
+        <managed-bean-name>loginBean</managed-bean-name>
+        <managed-bean-class>demo.pi.web.LoginBean</managed-bean-class>
+        <managed-bean-scope>request</managed-bean-scope>
+        <managed-property>
+            <property-name>sessionBean</property-name>
+            <value>#{sessionBean}</value>
+        </managed-property>
+    </managed-bean>
+
+    <managed-bean>
+        <managed-bean-name>dashboardBean</managed-bean-name>
+        <managed-bean-class>demo.pi.web.DashboardBean</managed-bean-class>
+        <managed-bean-scope>session</managed-bean-scope>
+        <managed-property>
+            <property-name>sessionBean</property-name>
+            <value>#{sessionBean}</value>
+        </managed-property>
+    </managed-bean>
+
+    <managed-bean>
+        <managed-bean-name>customerBean</managed-bean-name>
+        <managed-bean-class>demo.pi.web.CustomerBean</managed-bean-class>
+        <managed-bean-scope>session</managed-bean-scope>
+        <managed-property>
+            <property-name>sessionBean</property-name>
+            <value>#{sessionBean}</value>
+        </managed-property>
+    </managed-bean>
+
+    <managed-bean>
+        <managed-bean-name>policyBean</managed-bean-name>
+        <managed-bean-class>demo.pi.web.PolicyBean</managed-bean-class>
+        <managed-bean-scope>session</managed-bean-scope>
+        <managed-property>
+            <property-name>sessionBean</property-name>
+            <value>#{sessionBean}</value>
+        </managed-property>
+    </managed-bean>
+
+    <managed-bean>
+        <managed-bean-name>underwritingBean</managed-bean-name>
+        <managed-bean-class>demo.pi.web.UnderwritingBean</managed-bean-class>
+        <managed-bean-scope>session</managed-bean-scope>
+        <managed-property>
+            <property-name>sessionBean</property-name>
+            <value>#{sessionBean}</value>
+        </managed-property>
+    </managed-bean>
+
+    <managed-bean>
+        <managed-bean-name>claimBean</managed-bean-name>
+        <managed-bean-class>demo.pi.web.ClaimBean</managed-bean-class>
+        <managed-bean-scope>session</managed-bean-scope>
+        <managed-property>
+            <property-name>sessionBean</property-name>
+            <value>#{sessionBean}</value>
+        </managed-property>
+    </managed-bean>
+
+    <managed-bean>
+        <managed-bean-name>billingBean</managed-bean-name>
+        <managed-bean-class>demo.pi.web.BillingBean</managed-bean-class>
+        <managed-bean-scope>session</managed-bean-scope>
+        <managed-property>
+            <property-name>sessionBean</property-name>
+            <value>#{sessionBean}</value>
+        </managed-property>
+    </managed-bean>
+
+    <managed-bean>
+        <managed-bean-name>reinsuranceBean</managed-bean-name>
+        <managed-bean-class>demo.pi.web.ReinsuranceBean</managed-bean-class>
+        <managed-bean-scope>session</managed-bean-scope>
+        <managed-property>
+            <property-name>sessionBean</property-name>
+            <value>#{sessionBean}</value>
+        </managed-property>
+    </managed-bean>
+
+    <managed-bean>
+        <managed-bean-name>documentBean</managed-bean-name>
+        <managed-bean-class>demo.pi.web.DocumentBean</managed-bean-class>
+        <managed-bean-scope>session</managed-bean-scope>
+        <managed-property>
+            <property-name>sessionBean</property-name>
+            <value>#{sessionBean}</value>
+        </managed-property>
+    </managed-bean>
+
+    <managed-bean>
+        <managed-bean-name>taskBean</managed-bean-name>
+        <managed-bean-class>demo.pi.web.TaskBean</managed-bean-class>
+        <managed-bean-scope>session</managed-bean-scope>
+        <managed-property>
+            <property-name>sessionBean</property-name>
+            <value>#{sessionBean}</value>
+        </managed-property>
+    </managed-bean>
+
+    <managed-bean>
+        <managed-bean-name>reportBean</managed-bean-name>
+        <managed-bean-class>demo.pi.web.ReportBean</managed-bean-class>
+        <managed-bean-scope>session</managed-bean-scope>
+        <managed-property>
+            <property-name>sessionBean</property-name>
+            <value>#{sessionBean}</value>
+        </managed-property>
+    </managed-bean>
+
+    <managed-bean>
+        <managed-bean-name>adminBean</managed-bean-name>
+        <managed-bean-class>demo.pi.web.AdminBean</managed-bean-class>
+        <managed-bean-scope>session</managed-bean-scope>
+        <managed-property>
+            <property-name>sessionBean</property-name>
+            <value>#{sessionBean}</value>
+        </managed-property>
+    </managed-bean>
+
+    <!--
+      Global navigation (no from-view-id). Actions return null to stay on the page;
+      the outcomes below are returned only by sign-in, customer create, FNOL and a
+      lost session. Sign-in redirects so the address bar shows index.faces; the
+      others forward so the message added by the action is still shown.
+    -->
+    <navigation-rule>
+        <navigation-case>
+            <from-outcome>login</from-outcome>
+            <to-view-id>/login.jsp</to-view-id>
+        </navigation-case>
+        <navigation-case>
+            <from-outcome>index</from-outcome>
+            <to-view-id>/index.jsp</to-view-id>
+            <redirect/>
+        </navigation-case>
+        <navigation-case>
+            <from-outcome>customer</from-outcome>
+            <to-view-id>/customer.jsp</to-view-id>
+        </navigation-case>
+        <navigation-case>
+            <from-outcome>claim</from-outcome>
+            <to-view-id>/claim.jsp</to-view-id>
+        </navigation-case>
+        <navigation-case>
+            <from-outcome>policy</from-outcome>
+            <to-view-id>/policy.jsp</to-view-id>
+        </navigation-case>
+        <navigation-case>
+            <from-outcome>invoice</from-outcome>
+            <to-view-id>/invoice.jsp</to-view-id>
+        </navigation-case>
+    </navigation-rule>
+</faces-config>

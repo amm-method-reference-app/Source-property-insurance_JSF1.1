@@ -1,0 +1,18 @@
+# Local configuration with real values. Never commit.
+config/pi.properties
+config/pi.test.properties
+
+# Build output
+build/
+dist/
+
+# Third-party jars are downloaded locally (see lib/README.txt); they are not shipped here.
+lib/*.jar
+
+# Local documents uploaded during demo use
+storage/
+
+# Dump and backup files created by scripts/backup-demo-db.ps1
+backups/
+*.dump
+*.sql.gz

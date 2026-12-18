@@ -1,0 +1,26 @@
+<%--
+  Menu. Every item shows only when the signed-in user holds the permission. This is a
+  convenience: the services check the permission again on every call.
+--%>
+<div id="nav" role="navigation">
+<h:outputLink value="index.faces" rendered="#{sessionBean.loggedIn}"><h:outputText value="Home"/></h:outputLink>
+<h:outputLink value="customers.faces" rendered="#{sessionBean.perm['customer.read']}"><h:outputText value="Customers"/></h:outputLink>
+<h:outputLink value="policies.faces" rendered="#{sessionBean.perm['policy.read']}"><h:outputText value="Policies"/></h:outputLink>
+<h:outputLink value="referrals.faces" rendered="#{sessionBean.perm['underwriting.decide']}"><h:outputText value="Underwriting"/></h:outputLink>
+<h:outputLink value="claims.faces" rendered="#{sessionBean.perm['claim.read']}"><h:outputText value="Claims"/></h:outputLink>
+<h:outputLink value="billing.faces" rendered="#{sessionBean.perm['billing.read']}"><h:outputText value="Invoices"/></h:outputLink>
+<h:outputLink value="refunds.faces" rendered="#{sessionBean.perm['billing.read']}"><h:outputText value="Refunds"/></h:outputLink>
+<h:outputLink value="commissions.faces" rendered="#{sessionBean.perm['billing.read']}"><h:outputText value="Commissions"/></h:outputLink>
+<h:outputLink value="reinsurance.faces" rendered="#{sessionBean.perm['reinsurance.manage']}"><h:outputText value="Reinsurance"/></h:outputLink>
+<h:outputLink value="documents.faces" rendered="#{sessionBean.perm['customer.read']}"><h:outputText value="Documents"/></h:outputLink>
+<h:outputLink value="tasks.faces" rendered="#{sessionBean.perm['task.write']}"><h:outputText value="Tasks"/></h:outputLink>
+<h:outputLink value="reports.faces" rendered="#{sessionBean.perm['report.read']}"><h:outputText value="Reports"/></h:outputLink>
+</div>
+<div id="nav2" role="navigation">
+<h:outputLink value="admin-users.faces" rendered="#{sessionBean.perm['admin.manage']}"><h:outputText value="Users"/></h:outputLink>
+<h:outputLink value="admin-lookups.faces" rendered="#{sessionBean.loggedIn}"><h:outputText value="Lookups"/></h:outputLink>
+<h:outputLink value="audit.faces" rendered="#{sessionBean.perm['audit.read']}"><h:outputText value="Audit"/></h:outputLink>
+<h:outputLink value="jobs.faces" rendered="#{sessionBean.perm['job.run'] or sessionBean.perm['audit.read']}"><h:outputText value="Jobs"/></h:outputLink>
+<h:outputLink value="errors.faces" rendered="#{sessionBean.perm['audit.read']}"><h:outputText value="Errors"/></h:outputLink>
+<h:outputLink value="system.faces" rendered="#{sessionBean.perm['admin.manage']}"><h:outputText value="System"/></h:outputLink>
+</div>

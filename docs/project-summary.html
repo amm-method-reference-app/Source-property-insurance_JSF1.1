@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Project summary: property insurance on JSF 1.1</title>
+<style>body{font-family:Arial,Helvetica,sans-serif;background:#e6e6e6;margin:0;padding:24px;color:#222}
+.wrap{max-width:1000px;margin:0 auto}h1{margin:0 0 4px}h2{margin:0 0 10px;font-size:18px}
+.card{background:#fff;border-radius:6px;padding:18px 22px;margin:16px 0;box-shadow:0 1px 3px rgba(0,0,0,.15)}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid #ddd}
+th{background:#f3f3f3}td.n,th.n{text-align:right}.warn{background:#fff4d6;border-left:4px solid #c88a00;padding:10px 14px}
+.bad{color:#a00;font-weight:bold}.muted{color:#666;font-size:13px}code{background:#f0f0f0;padding:1px 4px}
+.cards{display:flex;flex-wrap:wrap;gap:12px}.stat{flex:1 1 200px;background:#f7f7f7;border-radius:6px;padding:12px 14px}
+.stat b{display:block;font-size:22px}
+.bar{background:#1b4f8a;color:#fff;padding:14px 22px;border-radius:6px}.bar h1{margin:0;font-size:24px}.bar .muted{color:#eee}a{color:#1b4f8a}</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="bar"><h1>Property insurance on JavaServer Faces 1.1 (Tomcat 5.5, PostgreSQL 8.0)</h1>
+<div class="muted">Measured 2026-12-17T08:20:44.282Z by <code>tools/count_loc.js</code></div></div>
+<div class="card warn"><b>Status: source-complete, not run.</b> Nothing was compiled, nothing was deployed to Tomcat, nothing ran against PostgreSQL, and no test has run.
+There is no JDK, Tomcat or PostgreSQL on the build machine. No application feature is "verified by execution".</div>
+
+<div class="card"><h2>At a glance</h2><div class="cards">
+<div class="stat"><b>12,683</b>source code lines (app plus test), above the 8,500-11,500 reference range</div>
+<div class="stat"><b>70</b>Java files</div>
+<div class="stat"><b>26</b>JSP view files</div>
+<div class="stat"><b>31</b>database tables</div>
+<div class="stat"><b>0 / 11</b>static-check errors / warnings</div>
+<div class="stat"><b>50</b>test sections declared (none run)</div></div></div>
+
+<div class="card"><h2>Technology stack</h2>
+<table><tr><th>Layer</th><th>Choice</th><th>Status</th></tr>
+<tr><td>View</td><td>JavaServer Faces 1.1 on JSP 2.0 (JSF 1.1 reference implementation)</td><td>Not run</td></tr>
+<tr><td>Container</td><td>Apache Tomcat 5.5 (Servlet 2.4, JSP 2.0)</td><td>Not run</td></tr>
+<tr><td>Language</td><td>Java source at 1.4 level (<code>-source 1.4 -target 1.4</code>)</td><td>Not compiled</td></tr>
+<tr><td>Database</td><td>PostgreSQL 8.0 over JDBC</td><td>Not run</td></tr>
+<tr><td>Build</td><td>Apache Ant (<code>build.xml</code>)</td><td>Not run</td></tr>
+<tr><td>Local tooling</td><td>Node.js scripts for line count, static check and these pages</td><td>Verified by execution (see below)</td></tr></table></div>
+
+<div class="card"><h2>Source size and largest files</h2>
+<table><tr><th>Kind</th><th class="n">Files</th><th class="n">Physical lines</th><th class="n">Code lines</th></tr><tr><td>app</td><td class="n">63</td><td class="n">11,492</td><td class="n">9,464</td></tr>
+<tr><td>test</td><td class="n">7</td><td class="n">3,793</td><td class="n">3,219</td></tr>
+<tr><td>source</td><td class="n">70</td><td class="n">15,285</td><td class="n">12,683</td></tr>
+<tr><td>pages</td><td class="n">26</td><td class="n">2,129</td><td class="n">2,029</td></tr>
+<tr><td>markup</td><td class="n">3</td><td class="n">357</td><td class="n">303</td></tr>
+<tr><td>css</td><td class="n">1</td><td class="n">108</td><td class="n">88</td></tr>
+<tr><td>sql</td><td class="n">2</td><td class="n">466</td><td class="n">401</td></tr>
+<tr><td>config</td><td class="n">2</td><td class="n">52</td><td class="n">30</td></tr>
+<tr><td>tooling</td><td class="n">9</td><td class="n">1,291</td><td class="n">1,120</td></tr></table>
+<p class="muted">"Code" excludes blank and comment-only lines. Source is app plus test Java: 12,683 lines, which is above the reference range
+(8,500 to 11,500). Pages, XML, CSS, SQL, config and tooling are reported separately and are not added to that total. Nothing was padded or trimmed to reach a number.</p>
+<table><tr><th>File</th><th>Kind</th><th class="n">Code lines</th></tr><tr><td>src/java/demo/pi/seed/SeedService.java</td><td>app</td><td class="n">918</td></tr>
+<tr><td>test/java/demo/pi/tests/ClaimBillingTest.java</td><td>test</td><td class="n">854</td></tr>
+<tr><td>test/java/demo/pi/tests/JobDocumentTest.java</td><td>test</td><td class="n">779</td></tr>
+<tr><td>test/java/demo/pi/tests/CustomerPolicyTest.java</td><td>test</td><td class="n">734</td></tr>
+<tr><td>src/java/demo/pi/service/PolicyService.java</td><td>app</td><td class="n">514</td></tr>
+<tr><td>src/java/demo/pi/service/ClaimService.java</td><td>app</td><td class="n">491</td></tr>
+<tr><td>src/java/demo/pi/service/BillingService.java</td><td>app</td><td class="n">457</td></tr>
+<tr><td>test/java/demo/pi/tests/SecurityTest.java</td><td>test</td><td class="n">440</td></tr>
+<tr><td>src/java/demo/pi/service/DocumentService.java</td><td>app</td><td class="n">394</td></tr>
+<tr><td>src/java/demo/pi/service/AdminService.java</td><td>app</td><td class="n">350</td></tr></table></div>
+
+<div class="card"><h2>Architecture</h2>
+<p>Browser, then Tomcat running the JSF servlet. Page beans in <code>demo.pi.web</code> hold presentation state only. They call static service classes in
+<code>demo.pi.service</code>, which check permissions at the service boundary (<code>Authz.require</code>), run each operation in one JDBC transaction (<code>Tx</code>) and write the audit row in the same transaction.
+Batch jobs (<code>demo.pi.job</code>) and the seed tool (<code>demo.pi.seed</code>) call the same services. Money is whole cents; time comes only from <code>Clock</code>.
+A connection is opened per transaction, without a pool, which is a training simplification.</p></div>
+
+<div class="card"><h2>Implemented surface and limitations</h2>
+<p>Written as source: login with lockout and idle expiry, customers and properties, rating, quote, bind, endorse, cancel, reinstate, renew, underwriting referrals and moratoria,
+claims with reserves, payments, recoveries and fraud review, invoices, payments, refunds, payment plans, commissions, reinsurance treaties and cessions, document upload with hash check,
+letters, tasks, reports with CSV, user, lookup and audit administration, five batch jobs and a guarded seed and reset tool. Each is <b>Not run</b>.</p>
+<ul><li>Nothing was compiled: no JDK was available, so the first real compile error is unknown. Expect some.</li><li>Nothing was deployed to Tomcat: the JSF 1.1 view state, hidden-token round trip, h:commandLink with f:param inside h:dataTable, and EL syntax are written from memory of the 1.1 API and are unverified.</li><li>No SQL ran: the schema was never loaded into PostgreSQL 8.0, so constraints, sequences and every SQL string are unverified.</li><li>The 50 test sections have not run; hand-worked expected values inside them are not results.</li><li>No connection pool: each transaction opens a connection.</li><li>Passwords use PBKDF2-HMAC-SHA1 (the only HMAC available on the era's JCE); must_change is stored but not enforced; no TLS.</li><li>No version column: concurrent edits of the same row are last write wins (money paths lock rows with SELECT FOR UPDATE).</li><li>File upload is a hand-written multipart parser in UploadServlet because JSF 1.1 has no upload component.</li><li>Five web pages output bean-built HTML with escape=false; each value is escaped in demo.pi.web.Html or restricted to digits and a hex token. This was read by hand, not tested.</li><li>Web search was unavailable (HTTP 400), so the research used direct page fetches only; several facts are listed as not verified in docs/RESEARCH-NOTE.md.</li></ul></div>
+
+<div class="card"><h2>Verification status</h2>
+<table><tr><th>State</th><th>What is in it</th></tr>
+<tr><td>Verified by execution</td><td>Only the local Node commands listed below. Nothing in the Java, JSP, XML or SQL.</td></tr>
+<tr><td>Statically checked</td><td>70 Java files, 26 JSP files, 2 XML files and 31 tables by <code>tools/static_check.js</code>:
+0 errors, 11 warnings. A heuristic cross-reference, not a Java compiler, not a JSP engine and not a PostgreSQL parser.</td></tr>
+<tr><td><b>Not run</b></td><td>Compilation, every application feature, all 50 declared test sections, the seed, the batch jobs and the Ant build. Nothing was executed.</td></tr></table>
+<h2 style="margin-top:16px">Commands that really ran</h2>
+<table><tr><th>Command</th><th>Result</th></tr><tr><td><code>node tools\static_check.js --out docs\static-check.json</code></td><td>exit 0: 70 Java files, 26 JSP/JSPF, 2 XML, 13 managed beans, 31 tables; 0 errors, 11 warnings (all .isEmpty( on List or Map receivers, valid in JDK 1.4)</td></tr>
+<tr><td><code>node tools\count_loc.js --out docs\loc-measurement.json</code></td><td>exit 0: app 9,464 + test 3,219 = 12,683 code lines in 70 Java files (reference range 8,500-11,500: outside, above by 1,183); 50 test sections declared</td></tr>
+<tr><td><code>node tools\build_pages.js</code></td><td>exit 0: wrote docs/project-summary.html and docs/token-usage-and-time.html</td></tr>
+<tr><td><code>node tools\check_html.js</code></td><td>exit 0: tags balanced, required sections present in order, 11 and 1 relative links resolve (a first run failed on a missing STATUS.md link; fixed)</td></tr></table>
+<p class="muted">These are the only commands that were executed. All of them are local Node.js tools reading the project's own files. No Java, JSP, XML schema or SQL was compiled, parsed by its real engine, or run. Results copied from the console on 2026-12-17. The run commands are also wrapped by scripts\check-all.ps1.</p></div>
+
+<div class="card"><h2>Documents</h2><ul>
+<li><a href="../README.md">README.md</a></li>
+<li><a href="STATUS.md">STATUS.md</a></li>
+<li><a href="BRING-UP.md">BRING-UP.md</a></li>
+<li><a href="STATIC-CHECK.md">STATIC-CHECK.md</a></li>
+<li><a href="TEST-ACCEPTANCE.md">TEST-ACCEPTANCE.md</a></li>
+<li><a href="OPERATIONS.md">OPERATIONS.md</a></li>
+<li><a href="ARCHITECTURE.md">ARCHITECTURE.md</a></li>
+<li><a href="CONTRACT.md">CONTRACT.md</a></li>
+<li><a href="RESEARCH-NOTE.md">RESEARCH-NOTE.md</a></li>
+<li><a href="LICENCE-ROUTES-REQUEST-DRAFT.md">LICENCE-ROUTES-REQUEST-DRAFT.md</a> (template, not sent)</li>
+<li><a href="token-usage-and-time.html">token-usage-and-time.html</a></li></ul></div>
+</div>
+</body>
+</html>

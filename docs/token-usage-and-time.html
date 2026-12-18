@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Token usage and time</title>
+<style>body{font-family:Arial,Helvetica,sans-serif;background:#e6e6e6;margin:0;padding:24px;color:#222}
+.wrap{max-width:1000px;margin:0 auto}h1{margin:0 0 4px}h2{margin:0 0 10px;font-size:18px}
+.card{background:#fff;border-radius:6px;padding:18px 22px;margin:16px 0;box-shadow:0 1px 3px rgba(0,0,0,.15)}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid #ddd}
+th{background:#f3f3f3}td.n,th.n{text-align:right}.warn{background:#fff4d6;border-left:4px solid #c88a00;padding:10px 14px}
+.bad{color:#a00;font-weight:bold}.muted{color:#666;font-size:13px}code{background:#f0f0f0;padding:1px 4px}
+.cards{display:flex;flex-wrap:wrap;gap:12px}.stat{flex:1 1 200px;background:#f7f7f7;border-radius:6px;padding:12px 14px}
+.stat b{display:block;font-size:22px}
+.bar{background:#6a3d9a;color:#fff;padding:14px 22px;border-radius:6px}.bar h1{margin:0;font-size:24px}.bar .muted{color:#eee}a{color:#1b4f8a}</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="bar"><h1>Token usage and time</h1>
+<div class="muted">Built from <code>docs/usage-record.json</code> and file timestamps by <code>tools/build_pages.js</code></div></div>
+<div class="card warn"><b>Read this first.</b> Token counts were not available to the assistant in this session (the usage tool reports only the context window, and the plan limits do not apply to this gateway), so every token figure is shown as unavailable rather than estimated. The session also covered earlier projects before this one, so a session total would not be this project's alone.</div>
+
+<div class="card"><h2>Summary cards</h2><div class="cards">
+<div class="stat"><b><span class="bad">unavailable</span></b>input tokens</div>
+<div class="stat"><b><span class="bad">unavailable</span></b>output tokens</div>
+<div class="stat"><b><span class="bad">unavailable</span></b>input plus output</div>
+<div class="stat"><b><span class="bad">unavailable</span></b>subagents launched</div>
+<div class="stat"><b>2026-12-17</b>first file created on disk</div>
+<div class="stat"><b>2026-12-17</b>last file changed on disk</div></div></div>
+
+<div class="card"><h2>Tokens by type</h2>
+<table><tr><th>Type</th><th class="n">Tokens</th></tr>
+<tr><td>Input</td><td class="n"><span class="bad">unavailable</span></td></tr>
+<tr><td>Output</td><td class="n"><span class="bad">unavailable</span></td></tr>
+<tr><td>Cache read</td><td class="n"><span class="bad">unavailable</span></td></tr>
+<tr><td>Cache creation</td><td class="n"><span class="bad">unavailable</span></td></tr></table>
+<p class="muted">Source: mcp session metadata (get_session) and file timestamps; no token telemetry was available.</p></div>
+
+<div class="card"><h2>By model</h2>
+<p><span class="bad">unavailable</span>: no per-model breakdown was available to this session.</p></div>
+
+<div class="card"><h2>By phase</h2>
+<p><span class="bad">unavailable</span>: per-phase token counts and timings were not recorded.</p></div>
+
+<div class="card"><h2>Timeline</h2>
+<table><tr><th>Measure</th><th class="n">Value</th></tr>
+<tr><td>Earliest project file creation time on disk</td><td class="n">2026-12-17T05:57:40.295Z</td></tr>
+<tr><td>Latest project file modification time on disk (before this page was written)</td><td class="n">2026-12-17T08:20:44.282Z</td></tr>
+<tr><td>Files counted for those timestamps</td><td class="n">135</td></tr></table>
+<table style="margin-top:10px"><tr><th>When</th><th>Event</th></tr><tr><td>2026-12-16T04:54:32Z</td><td>Session created (the session then also produced other sample applications; this project's start time was not recorded separately)</td></tr><tr><td>2026-12-17T08:18:27Z</td><td>Session last-activity time at the moment of the get_session query used for this page</td></tr></table>
+<p class="muted">File times show when files existed on disk. They are not effort or compute time, and they include idle waiting and the summarising of the conversation.</p></div>
+
+<div class="card"><h2>What this does not show</h2>
+<ul><li>Token counts of any kind, per model or per phase.</li><li>Time spent on this project alone: the session spans earlier projects, and only first-to-last file times on disk are shown.</li><li>The number of subagents launched for this project is not recorded in a form the page can read, so it is shown as unavailable.</li><li>Cost: none is estimated.</li><li>Active (non-idle) time: message timestamps were not available.</li></ul></div>
+
+<div class="card"><h2>How these numbers were produced</h2>
+<p>Token counts come from the session usage record that was copied by hand into <code>docs/usage-record.json</code> (null means the figure was not available). Dates come from
+file system timestamps read by <code>tools/build_pages.js</code>. Code size for scale: application 9,464, test 3,219, SQL 401 code lines
+from <code>tools/count_loc.js</code>. No tokens-per-line figure is given, because it would mix measured and unmeasured data. No figure on this page is estimated.</p></div>
+<p><a href="project-summary.html">Back to project summary</a></p>
+</div>
+</body>
+</html>
